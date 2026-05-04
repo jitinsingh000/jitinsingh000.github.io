@@ -1,0 +1,26 @@
+{
+  "files": {
+    "main.css": "/static/css/main.d1fcffdb.css",
+    "main.js": "/static/js/main.7f314d7d.js",
+    "static/media/jitin.jpg": "/static/media/jitin.c01433626db77d2e163e.jpg",
+    "static/media/DoubtFlowAI.png": "/static/media/DoubtFlowAI.23832f79812b9c3eced6.png",
+    "static/media/TalkATive.png": "/static/media/TalkATive.72be3a70d482aee148d8.png",
+    "static/media/redux.png": "/static/media/redux.644089796aa5d37d729e.png",
+    "static/media/html.png": "/static/media/html.ef5ea8135f5d3846c872.png",
+    "static/media/reactjs.png": "/static/media/reactjs.73dbb5bcec516da82694.png",
+    "static/media/jwtAuth.png": "/static/media/jwtAuth.5fc49568360e4b3886a8.png",
+    "static/media/adding and viewing notes.png": "/static/media/adding and viewing notes.c50dc15cf6f40e912848.png",
+    "static/media/ai-integration.jpg": "/static/media/ai-integration.1998b6137dc8e0f66a64.jpg",
+    "static/media/css.jpg": "/static/media/css.35531828a2377abe55d9.jpg",
+    "static/media/Git&GitHub.png": "/static/media/Git&GitHub.505bed59b80139782cc8.png",
+    "static/media/ChromeDevToolsBlue.png": "/static/media/ChromeDevToolsBlue.63ea0b08428a40724430.png",
+    "static/media/dsa.png": "/static/media/dsa.57260e8ad19a972f51c4.png",
+    "index.html": "/index.html",
+    "main.d1fcffdb.css.map": "/static/css/main.d1fcffdb.css.map",
+    "main.7f314d7d.js.map": "/static/js/main.7f314d7d.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.d1fcffdb.css",
+    "static/js/main.7f314d7d.js"
+  ]
+}
